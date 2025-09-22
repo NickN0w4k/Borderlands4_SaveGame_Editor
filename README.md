@@ -1,6 +1,6 @@
-# Borderlands 4 Savegame Editor
+# Borderlands 4 Save Editor
 
-A simple savegame editor for Borderlands 4, written in Python with a modern GUI.
+A simple Save editor for Borderlands 4, written in Python with a modern GUI.
 
 ## Features
 
@@ -26,8 +26,8 @@ A simple savegame editor for Borderlands 4, written in Python with a modern GUI.
 
 1.  **Clone or download the repository:**
     ```bash
-    git clone https://github.com/your-username/Borderlands4_SaveGame_Editor.git
-    cd Borderlands4_SaveGame_Editor
+    git clone https://github.com/your-username/Borderlands4_Save_Editor.git
+    cd Borderlands4_Save_Editor
     ```
 
 2.  **(Optional, but recommended) Create a virtual environment:**
@@ -72,7 +72,7 @@ A simple savegame editor for Borderlands 4, written in Python with a modern GUI.
 ## File Structure
 
 ```
-Borderlands4_SaveGame_Editor/
+Borderlands4_Save_Editor/
 ├── data/
 │   ├── all_collectibles.txt  # List of all collectibles
 │   └── all_cosmetics.csv     # List of all cosmetic items
